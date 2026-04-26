@@ -1,0 +1,40 @@
+# macOS
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+out/
+.next/
+build/
+
+# Electron
+.webpack/
+
+# TypeScript
+*.tsbuildinfo
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Editor
+.vscode/
+.idea/
+
+# Secrets (defensive)
+*.key
+*.pem
+*_secret
+*_token
+.anthropic_key
+.openai_key
+credentials.json
+service-account*.json
